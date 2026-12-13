@@ -1,0 +1,11 @@
+.venv/
+.git/
+.gitignore
+__pycache__/
+**/__pycache__/
+*.pyc
+data/
+reports/
+models/
+.env
+.vscode/

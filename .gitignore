@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+models/
+*.pt
+*.pth
+.env
+.vscode/
+reports/dataset_metadata.csv
